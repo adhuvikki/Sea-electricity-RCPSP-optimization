@@ -1,0 +1,16 @@
+
+# Data analysis
+numpy
+pandas
+openpyxl
+
+# Visualization
+matplotlib
+
+# Optimization
+ortools
+
+# Jupyter notebooks
+ipython
+ipykernel
+jupyter
